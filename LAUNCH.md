@@ -85,5 +85,6 @@ When volume justifies it:
 | Supabase connected (im_ prefix, custom auth) | ✅ Done 2026-07-22 |
 | Escrow accounts (admin-managed) | ✅ Done 2026-07-22 |
 | APK on real devices | ⬜ Owner: Step 3 |
-| GitHub repo + Vercel (web/admin) | ⬜ Owner + Claude |
+| GitHub repo (private) | ✅ github.com/Arslanasif9t9/influmarket |
+| Vercel live (web + admin) | ✅ influmarket9t9.vercel.app — full E2E tested 2026-07-22 |
 | Play Store | ⬜ Owner: Step 4 |
