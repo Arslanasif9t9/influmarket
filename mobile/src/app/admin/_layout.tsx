@@ -35,7 +35,9 @@ export default function AdminLayout() {
             if (!unlock(code)) setError('Wrong passcode.');
           }}
         />
-        <Text style={styles.hint}>Demo passcode: admin123</Text>
+        {(process.env.EXPO_PUBLIC_ADMIN_CODE ?? 'admin123') === 'admin123' && (
+          <Text style={styles.hint}>Demo passcode: admin123</Text>
+        )}
       </Screen>
     );
   }
